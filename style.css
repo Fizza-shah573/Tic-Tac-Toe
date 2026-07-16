@@ -1,0 +1,36 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.TicTac{
+    gap: 5px;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    border-radius: 5px;
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    background-color: cadetblue;
+    cursor: pointer;
+}
+
+.winnerClass{
+    background-color: greenyellow;
+}
